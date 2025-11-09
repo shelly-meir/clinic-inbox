@@ -1,0 +1,26 @@
+<div class="inbox-container">
+  <div class="inbox-header">
+    <div class="header-left">
+      <img src="/assets/icons/menu.svg" alt="menu" class="icon-small" />
+      <span class="arrow-icon">↑</span>
+      <span class="header-text">By Date</span>
+    </div>
+    <div class="header-right">
+      <img src="/assets/icons/sync.svg" alt="sync" class="icon-small" />
+      <span class="sync-time">8 min. ago</span>
+      <span class="minimize">—</span>
+    </div>
+  </div>
+
+  <div class="inbox-list">
+    @if (loading) {
+      <div class="loading">Loading...</div>
+    } @else if (error) {
+      <div class="error">{{ error }}</div>
+    } @else {
+      @for (request of requests; track request.id) {
+        <app-inbox-item [request]="request"></app-inbox-item>
+      }
+    }
+  </div>
+</div>

@@ -1,0 +1,102 @@
+.inbox-item {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.inbox-item:hover {
+  background: #f9fafb;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.patient-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.type-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.patient-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.timestamp {
+  font-size: 11px;
+  color: #2563eb;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.item-body {
+  margin-bottom: 6px;
+  padding-left: 26px;
+}
+
+.description {
+  font-size: 12px;
+  color: #1f2937;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-left: 26px;
+  font-size: 11px;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.footer-icon {
+  width: 14px;
+  height: 14px;
+  opacity: 0.7;
+}
+
+.sync-duration,
+.assigned-to,
+.panel-info {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.label-badge {
+  display: inline-block;
+  padding: 2px 6px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 10px;
+  color: #374151;
+  font-weight: 500;
+}
